@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gaurav & Mahi | 16th Anniversary</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body class="invite-page">
+
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+
+    <!-- PAGE 1: INVITATION CARD -->
+
+    <div id="invitationPage">
+
+        <main class="invite-shell">
+
+            <div class="top-label">
+                <span></span>
+                A CELEBRATION OF LOVE
+                <span></span>
+            </div>
+
+            <section class="invite-card">
+
+                <div class="card-border"></div>
+
+                <p class="eyebrow">
+                    YOU ARE CORDIALLY INVITED TO CELEBRATE
+                </p>
+
+                <div class="ornament">✦</div>
+
+                <h1>Gaurav <i>&</i> Mahi</h1>
+
+                <p class="anniversary-number">
+                    16
+                    <span>YEARS</span>
+                </p>
+
+                <p class="tagline">
+                    Together Forever – Celebrating Another
+                    <br>
+                    Beautiful Year of Love
+                </p>
+
+                <div class="gold-line"></div>
+
+                <p class="event-date">
+                    14 <span>FEBRUARY</span> 2027
+                </p>
+
+                <p class="event-time">
+                    6:00 PM — 9:00 PM
+                </p>
+
+                <button class="gold-button" id="openInvitation">
+                    OPEN INVITATION ❤️
+                </button>
+
+                <p class="bottom-note">
+                    WITH LOVE, GAURAV & MAHI
+                </p>
+
+            </section>
+
+            <p class="footer-note">
+                A beautiful journey, still unfolding.
+            </p>
+
+        </main>
+
+    </div>
+
+
+    <!-- PAGE 2: ANNIVERSARY WEBSITE -->
+
+    <div id="celebrationPage" style="display:none;">
+
+        <header class="site-header">
+
+            <a class="monogram" href="#">
+                G <span>&</span> M
+            </a>
+
+            <button class="back-link" id="backInvitation">
+                ← Invitation
+            </button>
+
+        </header>
+
+
+        <!-- HERO SECTION -->
+
+        <section class="hero-section">
+
+            <p class="eyebrow reveal">
+                A LOVE STORY THAT KEEPS BLOOMING
+            </p>
+
+            <h1 class="hero-title reveal">
+                Sixteen Years.
+                <br>
+                <em>One Beautiful Forever.</em>
+            </h1>
+
+            <p class="hero-subtitle reveal">
+                Celebrating the love, laughter and memories
+                of Gaurav & Mahi.
+            </p>
+
+            <div class="photo-frame reveal">
+
+                <img
+                    src="md.jpg"
+                    alt="Gaurav and Mahi"
+                    class="couple-photo"
+                >
+
+                <div class="photo-caption">
+                    Gaurav <span>♥</span> Mahi
+                </div>
+
+            </div>
+
+            <div class="scroll-cue">
+                SCROLL TO CELEBRATE
+                <span>↓</span>
+            </div>
+
+        </section>
+
+
+        <!-- LOVE MESSAGE -->
+
+        <section class="message-section reveal">
+
+            <div class="section-kicker">
+                14 FEBRUARY 2027
+            </div>
+
+            <h2>
+                Sixteen years of
+                <em>togetherness</em>
+            </h2>
+
+            <div class="gold-line"></div>
+
+            <p class="message-copy">
+
+                Some stories are written in the stars.
+
+                Theirs is written in countless little moments —
+                in smiles, in support, in laughter, and in a love
+                that grows more beautiful with every passing year.
+
+            </p>
+
+            <p class="message-highlight">
+
+                Together Forever – Celebrating Another
+                Beautiful Year of Love
+
+            </p>
+
+        </section>
+
+
+        <!-- EVENT DETAILS -->
+
+        <section class="event-section reveal">
+
+            <p class="eyebrow">
+                SAVE THE EVENING
+            </p>
+
+            <h2>
+                An evening to
+                <em>remember</em>
+            </h2>
+
+            <div class="event-details">
+
+                <div>
+                    <span class="detail-label">DATE</span>
+                    <strong>14 February 2027</strong>
+                </div>
+
+                <div>
+                    <span class="detail-label">TIME</span>
+                    <strong>6:00 PM – 9:00 PM</strong>
+                </div>
+
+            </div>
+
+            <p class="no-venue">
+                Join us as we celebrate sixteen wonderful
+                years of love.
+            </p>
+
+            <button class="gold-button" id="backInvitationBottom">
+                BACK TO INVITATION ❤️
+            </button>
+
+        </section>
+
+
+        <footer class="site-footer">
+
+            MADE WITH LOVE FOR GAURAV & MAHI
+            <span>♥</span>
+
+        </footer>
+
+
+        <!-- MUSIC -->
+
+        <audio id="bgMusic" src="music.mp3" loop></audio>
+
+        <button class="music-toggle" id="musicToggle">
+            ♫ <span>Play music</span>
+        </button>
+
+    </div>
+
+
+    <!-- FLOATING HEARTS -->
+
+    <div class="hearts-layer"></div>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+    <script>
+
+        const invitationPage =
+            document.getElementById("invitationPage");
+
+        const celebrationPage =
+            document.getElementById("celebrationPage");
+
+
+        // OPEN ANNIVERSARY PAGE
+
+        document.getElementById("openInvitation")
+        .addEventListener("click", function() {
+
+            invitationPage.style.display = "none";
+
+            celebrationPage.style.display = "block";
+
+            document.body.className = "celebration-page";
+
+            window.scrollTo(0, 0);
+
+            document.querySelectorAll(".reveal")
+            .forEach(element => {
+
+                element.classList.add("visible");
+
+            });
+
+        });
+
+
+        // BACK TO INVITATION
+
+        function goBack() {
+
+            celebrationPage.style.display = "none";
+
+            invitationPage.style.display = "block";
+
+            document.body.className = "invite-page";
+
+            window.scrollTo(0, 0);
+
+        }
+
+        document.getElementById("backInvitation")
+        .addEventListener("click", goBack);
+
+        document.getElementById("backInvitationBottom")
+        .addEventListener("click", goBack);
+
+
+    </script>
+
+</body>
+
+</html>
